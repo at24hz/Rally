@@ -1,0 +1,6 @@
+node_modules/
+dist/
+checks/
+Rally-Overdrive.zip
+*.log
+.DS_Store
